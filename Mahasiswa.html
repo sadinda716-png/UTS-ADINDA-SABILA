@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Dashboard - Adinda Sabila</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <aside class="sidebar">
+  <h2>Royal Dashboard</h2>
+  <nav>
+    <a class="active" href="index.html">Home</a>
+    <a href="mahasiswa.html">Mahasiswa</a>
+    <a href="kelas.html">Kelas</a>
+    <a href="#">Aktifitas</a>
+    <a href="#">Statistik</a>
+    <a href="#">Dokumen</a>
+    <a href="#">Settings</a>
+    <a class="signout" href="#">Sign Out</a>
+  </nav>
+</aside>
+
+
+  <main class="main">
+    <header class="top-header">
+      <input type="text" id="searchBox" placeholder="Cari Kelas, Dokumen, Aktifitas dll...">
+    </header>
+
+    <section class="welcome">
+      <div class="welcome-text">
+        <h1>Selamat Datang, Adinda Sabila</h1>
+        <h2>Kelas </h2>
+        <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya, dan 3 Lampiran Dokumen yang ada pada aplikasi ini.</p>
+      </div>
+      <img src="foto profil.jpg" alt="Adinda Sabila" class="profile-img">
+    </section>
+
+    <section class="dashboard">
+      <!-- Statistik mahasiswa menampilkan gambar -->
+      <div class="card statistik">
+        <h3>Statistik Mahasiswa</h3>
+        <img src="Screenshot 2025-11-11 235750.png" alt="Grafik Statistik Mahasiswa" class="statistik-img">
+      </div>
+
+      <div class="card progress">
+        <h3>Progres Kelas</h3>
+        <ul>
+          <div class="cards">
+          <li class="card"><b> Matakuliah A</b>  78 Pendaftar</li>
+          <li class="card"><b> Matakuliah B</b>  30 Pendaftar</li>
+          <li class="card"><b> Matakuliah C</b>  40 Pendaftar</li>
+          <li class="card"><b> Matakuliah d</b>  10 Pendaftar</li>
+          </ul>
+      </div>
+
+      <div class="card aktivitas">
+        <h3>Aktifitas Selanjutnya</h3>
+        <ul>
+            <li class="card"><b>Perkuliahan daring  1 </b>  Senin, 15 Januari 2025 </li>
+          <li class="card"><b>Perkuliahan daring  1 </b>  Selasa, 15 Februari 2025 </li>
+          <li class="card"><b>Perkuliahan daring  1 </b>  Rabu, 15 Maret 2025 </li>
+          <li class="card"><b>Perkuliahan daring  1 </b>  Kamis, 15 April 2025 </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card lampiran">
+      <h3>Lampiran </h3>
+      <div><b> Lampiran Dokumen 1</b> - Matakuliah A | Tugas Bersama Perkuliahan Daring | <a href="#">  Lihat Dokumen</a></div>
+      <div><b> Lampiran Dokumen 2</b> - Matakuliah B | Tugas Bersama Perkuliahan Daring | <a href="#">  Lihat Dokumen</a></div>
+      <div><b> Lampiran Dokumen 3</b> - Matakuliah C | Tugas Bersama Perkuliahan Daring | <a href="#">  Lihat Dokumen</a></div>
+    </section>
+
+    <footer>
+      © 2025 Adinda Sabila | Universitas Royal | Sistem Informasi
+    </footer>
+  </main>
+
+  <script src="scrip.js"></script>
+</body>
+</html>
